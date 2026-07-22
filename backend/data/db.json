@@ -1,0 +1,11 @@
+{
+  "messages": [
+    {
+      "id": "m1",
+      "room": "general",
+      "user": "System",
+      "text": "Welcome to ChatFlow! Messages here are saved to the database.",
+      "timestamp": "2026-07-15T08:00:00.000Z"
+    }
+  ]
+}

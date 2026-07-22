@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ChatFlow — Real-Time Chat App</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="joinScreen" class="screen">
+    <div class="card">
+      <h1>ChatFlow</h1>
+      <p class="subtitle">Real-Time Chat App</p>
+
+      <form id="joinForm">
+        <input type="text" id="usernameInput" placeholder="Your name" required />
+        <input type="text" id="roomInput" placeholder="Room name" value="general" required />
+        <button type="submit" class="btn-primary">Join Chat</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="chatScreen" class="screen hidden">
+    <header>
+      <div>
+        <h1 id="roomTitle">#general</h1>
+        <span id="onlineCount" class="online-count"></span>
+      </div>
+      <button id="leaveBtn" class="btn-secondary">Leave</button>
+    </header>
+
+    <main>
+      <div id="messages" class="messages"></div>
+      <p id="typingIndicator" class="typing-indicator hidden"></p>
+
+      <form id="messageForm" class="message-form">
+        <input type="text" id="messageInput" placeholder="Type a message..." autocomplete="off" required />
+        <button type="submit" class="btn-primary">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
